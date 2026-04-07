@@ -1,1 +1,2 @@
 Antoine Brown
+brownanto@oregonstate.edu
